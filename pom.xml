@@ -7,6 +7,17 @@
     <version>0.1.0-SNAPSHOT</version>
     <packaging>jar</packaging>
 
+    <name>New Chromatik Plugin</name>
+    <description>A plugin for Chromatik lighting workstation.</description>
+    <url>https://github.com/jkbelcher/PluginName</url>
+    <inceptionYear>2026</inceptionYear>
+    <developers>
+        <developer>
+            <name>Justin K. Belcher</name>
+            <email>justin@jkb.studio</email>
+        </developer>
+    </developers>
+
     <properties>
         <maven.compiler.release>25</maven.compiler.release>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
