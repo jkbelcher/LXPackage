@@ -2,7 +2,7 @@
  * @author Justin Belcher <justin@jkb.studio>
  */
 
-package mypackage;
+package jkb.lx.mypackage;
 
 import heronarts.lx.LX;
 
